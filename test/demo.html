@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">Num1</label> 
+    <input type="text" placeholder=".." id="num1">
+    <label for="">Num2</label>
+    <input type="text" placeholder=".." id="num2">
+     <label for="">Total</label>
+    <input type="text"  id="total" placeholder=".">
+    <button type="button" onclick="sum()">+</button>
+    <button type="button" onclick="min()">-</button>
+    <button type="button" onclick="kun()">*</button>
+    <button type="button" onclick="jek()">/</button>
+</body>
+</html>
+<script>
+    let num1=document.getElementById("num1");
+    let num2=document.getElementById("num2");
+    function sum(){
+        let total=document.getElementById("total").value = parseFloat(num1.value) + parseFloat(num2.value);
+    }
+    function min(){
+        let total=document.getElementById("total").value = parseFloat(num1.value) - parseFloat(num2.value);
+    }
+     function kun(){
+        let total=document.getElementById("total").value = parseFloat(num1.value) * parseFloat(num2.value);
+    }
+     function jek(){
+        let total=document.getElementById("total").value = parseFloat(num1.value) / parseFloat(num2.value);
+    }
+    
+</script>
